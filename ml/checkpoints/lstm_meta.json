@@ -1,0 +1,60 @@
+{
+  "model_version": "temporal-lstm-8x11-v1",
+  "seq_len": 8,
+  "feature_dim": 11,
+  "test_precision_macro": 1.0,
+  "test_recall_macro": 1.0,
+  "test_f1_macro": 1.0,
+  "confusion_matrix": [
+    [
+      200,
+      0,
+      0
+    ],
+    [
+      0,
+      200,
+      0
+    ],
+    [
+      0,
+      0,
+      200
+    ]
+  ],
+  "classification_report": {
+    "compliant": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "uncertain_review": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "persistent_violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 600.0
+    }
+  },
+  "latency_ms": 0.0042,
+  "note": "Evaluated on split-isolated labeled temporal benchmark sequences anchored in Construction-PPE test split; rule-based persistence engine runs alongside LSTM in production."
+}

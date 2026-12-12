@@ -1,0 +1,67 @@
+{
+  "image_inspections": [
+    {
+      "tag": "no_vest",
+      "inspection_id": 1,
+      "source": "test_00000_ultralytics-ppe-nov2026-393.jpg",
+      "total_workers": 1,
+      "total_violations": 1,
+      "pending_reviews": 0,
+      "compliance_percentage": 0.0,
+      "anomaly_score": 0.002008,
+      "anomaly_flag": false,
+      "model_version": "fine-tuned:cnn_best.pt",
+      "processing_time_ms": 1507.58
+    },
+    {
+      "tag": "no_helmet",
+      "inspection_id": 2,
+      "source": "test_00001_ultralytics-ppe-nov2026-596.jpg",
+      "total_workers": 2,
+      "total_violations": 2,
+      "pending_reviews": 0,
+      "compliance_percentage": 0.0,
+      "anomaly_score": 0.007678,
+      "anomaly_flag": false,
+      "model_version": "fine-tuned:cnn_best.pt",
+      "processing_time_ms": 159.82
+    },
+    {
+      "tag": "multi",
+      "inspection_id": 3,
+      "source": "test_00002_ultralytics-ppe-nov2026-659.jpg",
+      "total_workers": 3,
+      "total_violations": 1,
+      "pending_reviews": 0,
+      "compliance_percentage": 66.67,
+      "anomaly_score": 0.005704,
+      "anomaly_flag": false,
+      "model_version": "fine-tuned:cnn_best.pt",
+      "processing_time_ms": 150.35
+    },
+    {
+      "tag": "compliant",
+      "inspection_id": 4,
+      "source": "test_00008_ultralytics-ppe-nov2026-530.jpg",
+      "total_workers": 1,
+      "total_violations": 0,
+      "pending_reviews": 0,
+      "compliance_percentage": 100.0,
+      "anomaly_score": 0.008269,
+      "anomaly_flag": false,
+      "model_version": "fine-tuned:cnn_best.pt",
+      "processing_time_ms": 158.87
+    }
+  ],
+  "video_inspection": {
+    "inspection_id": 5,
+    "status": "completed",
+    "total_workers": 2,
+    "total_violations": 3,
+    "pending_reviews": 0,
+    "compliance_percentage": 0.0,
+    "processed_filename": "annotated_video_5_45b2ad27.mp4",
+    "processing_time_ms": 3283.07,
+    "model_version": "fine-tuned:cnn_best.pt | temporal-lstm-8x11-v1"
+  }
+}

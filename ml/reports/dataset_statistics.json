@@ -1,0 +1,97 @@
+{
+  "dataset_name": "Ultralytics Construction-PPE",
+  "license": "CC BY 4.0",
+  "total_valid_images": 1000,
+  "unique_dhash_groups": 1000,
+  "skipped_corrupt_images": 0,
+  "skipped_missing_labels": 0,
+  "split_ratios_actual": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "splits": {
+    "train": {
+      "images": 700,
+      "annotations": 10278,
+      "class_counts": {
+        "Person": 1680,
+        "boots": 1668,
+        "forklift": 256,
+        "gloves": 1324,
+        "goggles": 524,
+        "helmet": 1078,
+        "no_boots": 527,
+        "no_gloves": 734,
+        "no_goggle": 254,
+        "no_helmet": 581,
+        "no_vest": 409,
+        "vest": 1243
+      }
+    },
+    "val": {
+      "images": 150,
+      "annotations": 2318,
+      "class_counts": {
+        "Person": 383,
+        "boots": 415,
+        "forklift": 52,
+        "gloves": 335,
+        "goggles": 118,
+        "helmet": 252,
+        "no_boots": 113,
+        "no_gloves": 126,
+        "no_goggle": 49,
+        "no_helmet": 112,
+        "no_vest": 73,
+        "vest": 290
+      }
+    },
+    "test": {
+      "images": 150,
+      "annotations": 2267,
+      "class_counts": {
+        "Person": 380,
+        "boots": 401,
+        "forklift": 40,
+        "gloves": 270,
+        "goggles": 109,
+        "helmet": 246,
+        "no_boots": 107,
+        "no_gloves": 182,
+        "no_goggle": 44,
+        "no_helmet": 120,
+        "no_vest": 85,
+        "vest": 283
+      }
+    }
+  },
+  "overall_class_counts": {
+    "Person": 2443,
+    "boots": 2484,
+    "forklift": 348,
+    "gloves": 1929,
+    "goggles": 751,
+    "helmet": 1576,
+    "no_boots": 747,
+    "no_gloves": 1042,
+    "no_goggle": 347,
+    "no_helmet": 813,
+    "no_vest": 567,
+    "vest": 1816
+  },
+  "classes": {
+    "0": "helmet",
+    "1": "gloves",
+    "2": "vest",
+    "3": "boots",
+    "4": "goggles",
+    "5": "Person",
+    "6": "no_helmet",
+    "7": "no_goggle",
+    "8": "no_gloves",
+    "9": "no_boots",
+    "10": "forklift",
+    "11": "no_vest"
+  }
+}

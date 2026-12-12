@@ -1,0 +1,72 @@
+{
+  "total_images": 1000,
+  "total_labels": 1001,
+  "original_split_counts": {
+    "train": 800,
+    "val": 200
+  },
+  "yaml_contents": {
+    "construction-ppe\\data.yaml": {
+      "path": "construction-ppe",
+      "train": "images/train",
+      "val": "images/val",
+      "names": {
+        "0": "helmet",
+        "1": "gloves",
+        "2": "vest",
+        "3": "boots",
+        "4": "goggles",
+        "5": "Person",
+        "6": "no_helmet",
+        "7": "no_goggle",
+        "8": "no_gloves",
+        "9": "no_boots",
+        "10": "forklift",
+        "11": "no_vest"
+      }
+    }
+  },
+  "class_instance_counts": {
+    "0": 1576,
+    "1": 1929,
+    "2": 1816,
+    "3": 2484,
+    "4": 751,
+    "5": 2443,
+    "6": 813,
+    "7": 347,
+    "8": 1042,
+    "9": 747,
+    "10": 348,
+    "11": 567
+  },
+  "class_image_presence": {
+    "0": 759,
+    "1": 682,
+    "2": 801,
+    "3": 731,
+    "4": 539,
+    "5": 991,
+    "6": 428,
+    "7": 283,
+    "8": 434,
+    "9": 315,
+    "10": 247,
+    "11": 384
+  },
+  "corrupted_images_count": 0,
+  "missing_label_images_count": 0,
+  "empty_label_files_count": 0,
+  "invalid_bbox_rows_count": 0,
+  "exact_duplicate_groups": 0,
+  "near_duplicate_dhash_groups": 0,
+  "resolution_stats": {
+    "min_width": 1152,
+    "max_width": 2048,
+    "median_width": 2048,
+    "min_height": 848,
+    "max_height": 2048,
+    "median_height": 1360
+  },
+  "sample_invalid_bboxes": []
+}

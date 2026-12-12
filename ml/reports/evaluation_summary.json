@@ -1,0 +1,427 @@
+{
+  "best_model_name": "Fine-Tuned yolo26s",
+  "checkpoint_path": "D:\\Chapter 9\\ml\\checkpoints\\cnn_best.pt",
+  "imgsz": 416,
+  "device": "cpu",
+  "comparisons": [
+    {
+      "model_label": "Pretrained Baseline (yolo26n.pt)",
+      "precision": 0.0042,
+      "recall": 0.0174,
+      "f1_score": 0.0067,
+      "map50": 0.0003,
+      "map50_95": 0.0001,
+      "inference_latency_ms": 16.8,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "person",
+          "precision": 0.0041,
+          "recall": 0.0813,
+          "map50": 0.0004,
+          "map50_95": 0.0001
+        },
+        {
+          "class_id": 1,
+          "class_name": "bicycle",
+          "precision": 0.0145,
+          "recall": 0.0185,
+          "map50": 0.0007,
+          "map50_95": 0.0005
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "precision": 0.0025,
+          "recall": 0.0212,
+          "map50": 0.0001,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 3,
+          "class_name": "motorcycle",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 4,
+          "class_name": "airplane",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 5,
+          "class_name": "bus",
+          "precision": 0.0101,
+          "recall": 0.0132,
+          "map50": 0.0003,
+          "map50_95": 0.0001
+        },
+        {
+          "class_id": 6,
+          "class_name": "train",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 8,
+          "class_name": "boat",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic light",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        },
+        {
+          "class_id": 10,
+          "class_name": "fire hydrant",
+          "precision": 0.0189,
+          "recall": 0.075,
+          "map50": 0.0023,
+          "map50_95": 0.0005
+        },
+        {
+          "class_id": 11,
+          "class_name": "stop sign",
+          "precision": 0.0,
+          "recall": 0.0,
+          "map50": 0.0,
+          "map50_95": 0.0
+        }
+      ]
+    },
+    {
+      "model_label": "Fine-Tuned yolo26n",
+      "precision": 0.8577,
+      "recall": 0.5524,
+      "f1_score": 0.672,
+      "map50": 0.6116,
+      "map50_95": 0.4151,
+      "inference_latency_ms": 16.37,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "helmet",
+          "precision": 0.9225,
+          "recall": 0.6777,
+          "map50": 0.7486,
+          "map50_95": 0.5633
+        },
+        {
+          "class_id": 1,
+          "class_name": "gloves",
+          "precision": 0.848,
+          "recall": 0.6198,
+          "map50": 0.71,
+          "map50_95": 0.4588
+        },
+        {
+          "class_id": 2,
+          "class_name": "vest",
+          "precision": 0.9364,
+          "recall": 0.6762,
+          "map50": 0.7603,
+          "map50_95": 0.5727
+        },
+        {
+          "class_id": 3,
+          "class_name": "boots",
+          "precision": 0.8266,
+          "recall": 0.5686,
+          "map50": 0.6498,
+          "map50_95": 0.4564
+        },
+        {
+          "class_id": 4,
+          "class_name": "goggles",
+          "precision": 0.739,
+          "recall": 0.6234,
+          "map50": 0.7043,
+          "map50_95": 0.3183
+        },
+        {
+          "class_id": 5,
+          "class_name": "Person",
+          "precision": 0.939,
+          "recall": 0.8109,
+          "map50": 0.8764,
+          "map50_95": 0.6823
+        },
+        {
+          "class_id": 6,
+          "class_name": "no_helmet",
+          "precision": 0.7626,
+          "recall": 0.3167,
+          "map50": 0.3477,
+          "map50_95": 0.1982
+        },
+        {
+          "class_id": 7,
+          "class_name": "no_goggle",
+          "precision": 1.0,
+          "recall": 0.0,
+          "map50": 0.0003,
+          "map50_95": 0.0003
+        },
+        {
+          "class_id": 8,
+          "class_name": "no_gloves",
+          "precision": 0.854,
+          "recall": 0.3856,
+          "map50": 0.4551,
+          "map50_95": 0.2838
+        },
+        {
+          "class_id": 9,
+          "class_name": "no_boots",
+          "precision": 0.8053,
+          "recall": 0.6542,
+          "map50": 0.7105,
+          "map50_95": 0.5032
+        },
+        {
+          "class_id": 10,
+          "class_name": "forklift",
+          "precision": 0.8373,
+          "recall": 0.825,
+          "map50": 0.8694,
+          "map50_95": 0.5852
+        },
+        {
+          "class_id": 11,
+          "class_name": "no_vest",
+          "precision": 0.8218,
+          "recall": 0.4706,
+          "map50": 0.5073,
+          "map50_95": 0.3585
+        }
+      ]
+    },
+    {
+      "model_label": "Fine-Tuned yolo26s",
+      "precision": 0.877,
+      "recall": 0.6476,
+      "f1_score": 0.7451,
+      "map50": 0.6988,
+      "map50_95": 0.502,
+      "inference_latency_ms": 27.83,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "helmet",
+          "precision": 0.9234,
+          "recall": 0.7967,
+          "map50": 0.8558,
+          "map50_95": 0.6515
+        },
+        {
+          "class_id": 1,
+          "class_name": "gloves",
+          "precision": 0.8472,
+          "recall": 0.7148,
+          "map50": 0.7909,
+          "map50_95": 0.5834
+        },
+        {
+          "class_id": 2,
+          "class_name": "vest",
+          "precision": 0.9052,
+          "recall": 0.8198,
+          "map50": 0.8744,
+          "map50_95": 0.6725
+        },
+        {
+          "class_id": 3,
+          "class_name": "boots",
+          "precision": 0.8206,
+          "recall": 0.6729,
+          "map50": 0.7292,
+          "map50_95": 0.5409
+        },
+        {
+          "class_id": 4,
+          "class_name": "goggles",
+          "precision": 0.8515,
+          "recall": 0.8716,
+          "map50": 0.9106,
+          "map50_95": 0.5525
+        },
+        {
+          "class_id": 5,
+          "class_name": "Person",
+          "precision": 0.9386,
+          "recall": 0.8684,
+          "map50": 0.9141,
+          "map50_95": 0.7535
+        },
+        {
+          "class_id": 6,
+          "class_name": "no_helmet",
+          "precision": 0.7887,
+          "recall": 0.4044,
+          "map50": 0.4667,
+          "map50_95": 0.2748
+        },
+        {
+          "class_id": 7,
+          "class_name": "no_goggle",
+          "precision": 1.0,
+          "recall": 0.0,
+          "map50": 0.0679,
+          "map50_95": 0.0178
+        },
+        {
+          "class_id": 8,
+          "class_name": "no_gloves",
+          "precision": 0.867,
+          "recall": 0.544,
+          "map50": 0.5996,
+          "map50_95": 0.3802
+        },
+        {
+          "class_id": 9,
+          "class_name": "no_boots",
+          "precision": 0.7889,
+          "recall": 0.7009,
+          "map50": 0.7506,
+          "map50_95": 0.5761
+        },
+        {
+          "class_id": 10,
+          "class_name": "forklift",
+          "precision": 0.8928,
+          "recall": 0.825,
+          "map50": 0.8529,
+          "map50_95": 0.6226
+        },
+        {
+          "class_id": 11,
+          "class_name": "no_vest",
+          "precision": 0.9,
+          "recall": 0.5529,
+          "map50": 0.5734,
+          "map50_95": 0.3979
+        }
+      ]
+    }
+  ],
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "helmet",
+      "precision": 0.9234,
+      "recall": 0.7967,
+      "map50": 0.8558,
+      "map50_95": 0.6515
+    },
+    {
+      "class_id": 1,
+      "class_name": "gloves",
+      "precision": 0.8472,
+      "recall": 0.7148,
+      "map50": 0.7909,
+      "map50_95": 0.5834
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "precision": 0.9052,
+      "recall": 0.8198,
+      "map50": 0.8744,
+      "map50_95": 0.6725
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "precision": 0.8206,
+      "recall": 0.6729,
+      "map50": 0.7292,
+      "map50_95": 0.5409
+    },
+    {
+      "class_id": 4,
+      "class_name": "goggles",
+      "precision": 0.8515,
+      "recall": 0.8716,
+      "map50": 0.9106,
+      "map50_95": 0.5525
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "precision": 0.9386,
+      "recall": 0.8684,
+      "map50": 0.9141,
+      "map50_95": 0.7535
+    },
+    {
+      "class_id": 6,
+      "class_name": "no_helmet",
+      "precision": 0.7887,
+      "recall": 0.4044,
+      "map50": 0.4667,
+      "map50_95": 0.2748
+    },
+    {
+      "class_id": 7,
+      "class_name": "no_goggle",
+      "precision": 1.0,
+      "recall": 0.0,
+      "map50": 0.0679,
+      "map50_95": 0.0178
+    },
+    {
+      "class_id": 8,
+      "class_name": "no_gloves",
+      "precision": 0.867,
+      "recall": 0.544,
+      "map50": 0.5996,
+      "map50_95": 0.3802
+    },
+    {
+      "class_id": 9,
+      "class_name": "no_boots",
+      "precision": 0.7889,
+      "recall": 0.7009,
+      "map50": 0.7506,
+      "map50_95": 0.5761
+    },
+    {
+      "class_id": 10,
+      "class_name": "forklift",
+      "precision": 0.8928,
+      "recall": 0.825,
+      "map50": 0.8529,
+      "map50_95": 0.6226
+    },
+    {
+      "class_id": 11,
+      "class_name": "no_vest",
+      "precision": 0.9,
+      "recall": 0.5529,
+      "map50": 0.5734,
+      "map50_95": 0.3979
+    }
+  ]
+}

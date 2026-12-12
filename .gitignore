@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Databases & Media
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+
+# Large datasets & raw downloads
+ml/datasets/raw/
+ml/datasets/construction-ppe/
+ml/datasets/processed/
+ml/runs/
+*.zip
+*.tar.gz
+*.part*
+/yolo*.pt
+
+# Env & logs
+.env
+*.log
